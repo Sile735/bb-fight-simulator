@@ -411,3 +411,53 @@ class DestroyArmor(Active):
 
 for _c in (Batter, DestroyArmor):
     REGISTRY[_c.script] = _c
+
+
+def add_bleed(target, src):
+    from .effects import Bleeding
+    if target.is_alive() and not getattr(target.p, "immune_bleeding", False):
+        eff = target.add_skill(Bleeding())
+        src.bump("bleeds")
+        return eff
+    return None
+
+
+class Cleave(Active):
+    """skills/actives/cleave.nut: 4 AP, 12 Fatigue (+3 on the Two-Handed Scimitar), direct 0.25; a hit dealing at least
+    6 HP adds a bleeding stack (Reforged stacking bleed)."""
+    script = "actives/cleave"
+    id, name = "actives.cleave", "Cleave"
+    base_ap, base_fatigue, direct_damage = 4, 12, 0.25
+    injuries = CUTTING
+
+    def on_after_update(self, p):
+        if "cleaver" in p.specialized:
+            self.fatigue_cost_mult = 0.75
+
+    def on_use(self, target, free):
+        before = target.hp
+        hit = attack(self.actor, target, self, free)
+        if hit and target.is_alive() and before - target.hp >= 6:
+            add_bleed(target, self.actor)
+        return hit
+
+
+class Decapitate(Active):
+    """skills/actives/decapitate.nut: 4 AP, 20 Fatigue, direct 0.25, damage x(1 + missing HP fraction of the target)."""
+    script = "actives/decapitate"
+    id, name = "actives.decapitate", "Decapitate"
+    base_ap, base_fatigue, direct_damage = 4, 20, 0.25
+    injuries = CUTTING
+
+    def on_after_update(self, p):
+        if "cleaver" in p.specialized:
+            self.fatigue_cost_mult = 0.75
+
+    def on_any_skill_used(self, skill, target, p):
+        super().on_any_skill_used(skill, target, p)
+        if skill is self and target is not None:
+            p.damage_regular_mult += 1.0 - target.hp / float(target.hp_max())
+
+
+for _c in (Cleave, Decapitate):
+    REGISTRY[_c.script] = _c

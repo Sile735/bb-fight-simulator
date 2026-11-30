@@ -8,7 +8,7 @@ import random
 
 from . import data
 from .actor import Actor
-from .ai import PriorityController, UnholdController, destroy_armor_worth_it, ironbreaker_ready
+from .ai import PriorityController, UnholdController, decapitate_worth_it, destroy_armor_worth_it, ironbreaker_ready
 from .const import REACH_DEFAULT
 from .items import Armor, Shield, Weapon
 from .library import actives, perks
@@ -138,6 +138,32 @@ ENEMIES = {
                 "Knights one), no Knock Back, Rotation or Cover Ally",
         ignored=["actives/knock_back", "actives/rf_cover_ally_skill"],
         status={"warhammer": "verified"},
+    ),
+    "nomad_executioner": dict(
+        # vanilla humans/executioner.nut (assignRandomEquipment) + Reforged hooks/entity/tactical/humans/executioner.nut
+        # (onInit perks; onSpawned: whole perk group of the weapon, Duelist if the weapon is duelist-valid else
+        # Formidable Approach, Sweeping Strikes if AoE else Small Target). Weapon fixed to the Two-Handed Scimitar
+        # (Cleaver): Cleave costs 4 AP so it is duelist-valid -> Duelist; not AoE -> Small Target.
+        label="Nomad Executioner", actor="Executioner", race="human",
+        perks=["perk.crippling_strikes", "perk.coup_de_grace", "perk.battle_forged", "perk.killing_frenzy",
+               "perk.rf_calculated_strikes", "perk.fearsome", "perk.rf_menacing", "perk.rf_skirmisher",
+               "perk.rf_survival_instinct", "perk.duelist", "perk.rf_small_target"],
+        innate_skills=["actives/throw_dirt_skill"],
+        perk_group_tier=7,
+        loadouts={
+            "scimitar": dict(mainhand="weapons/oriental/two_handed_scimitar",
+                             body=[(1, "armor/lamellar_harness"), (1, "armor/heavy_lamellar_armor")],
+                             head=[(1, "helmets/oriental/nomad_reinforced_helmet"),
+                                   (1, "helmets/oriental/southern_helmet_with_coif"),
+                                   (1, "helmets/oriental/turban_helmet")]),
+        },
+        rules=[("actives.decapitate", decapitate_worth_it), ("actives.cleave", None)],
+        recover_for="actives.cleave",
+        tactics="walks in; Decapitate when the game AI's gates pass (target <= 80% HP, more HP than an average hit, "
+                "not both armor pieces >= 100), otherwise Cleave; Recover when out of Fatigue. SIMPLIFICATION: never "
+                "Throws Dirt (Distract scores 50 vs 130 for attacks)",
+        ignored=["actives/throw_dirt_skill", "actives/split_shield"],
+        status={"scimitar": "verified"},
     ),
     "unhold_frost_armored": dict(
         # In game: "Armored Unhold" (EntityType BarbarianUnholdFrost). vanilla unhold_frost_armored.nut +

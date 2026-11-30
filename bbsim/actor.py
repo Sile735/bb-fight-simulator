@@ -21,6 +21,8 @@ class Actor:
         self.fight = None
         self.controller = None
         self.acted_this_turn = False
+        self.turn_started = False         # actor.isTurnStarted
+        self.turn_done = False            # actor.isTurnDone (this round)
         self.stats = {}
         self.missing = []                 # skills/perks the engine does not implement yet (for the roadmap)
         self.natural_armor = {HEAD: 0.0, BODY: 0.0}   # BaseProperties.Armor (e.g. Frost Unhold 90/90)
@@ -161,7 +163,8 @@ class Actor:
 
     def initiative(self, p=None):  # actor.getInitiative
         p = p or self.p
-        return sq_round(p.initiative * p.initiative_mult - self.fatigue * 1.0 - max(0, self.base.stamina - p.stamina))
+        return sq_round(p.initiative * p.initiative_mult - self.fatigue * p.fatigue_to_initiative_rate
+                        - max(0, self.base.stamina - p.stamina))
 
     def turn_order_initiative(self):  # actor.getTurnOrderInitiative (no Wait in this engine)
         p = self.p

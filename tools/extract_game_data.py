@@ -91,7 +91,12 @@ def apply_statements(item, body, unparsed, origin):
         m = re.fullmatch(r"this\.m\.(\w+)\s*([-+*]?=)\s*(.+?);?", st)
         if m:
             key, op, val = m.group(1), m.group(2), parse_literal(m.group(3))
-            if op == "=":
+            if op == "=" and isinstance(val, dict) and "flags" in val and f"this.m.{key}" in m.group(3) \
+                    and isinstance(item.get(key), dict):
+                # e.g. Reforged: this.m.ItemType = this.m.ItemType | ::Const.Items.ItemType.RF_Southern (add, not replace)
+                item[key] = {"flags": item[key].get("flags", []) + [f for f in val["flags"]
+                                                                    if f not in item[key].get("flags", [])]}
+            elif op == "=":
                 item[key] = val
             elif isinstance(val, (int, float)) and isinstance(item.get(key), (int, float)):
                 item[key] = item[key] + val if op == "+=" else item[key] - val if op == "-=" else item[key] * val

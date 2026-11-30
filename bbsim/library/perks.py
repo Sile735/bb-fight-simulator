@@ -736,6 +736,125 @@ class NoEffectInDuel(Perk):
         self.id = pid
 
 
+class CleaverMastery(Perk):
+    """vanilla perk_mastery_cleaver (IsSpecializedInCleavers) + Reforged hook: cleaver hits dealing at least 6 HP add a
+    bleeding stack (once per skill use); adds Bloodlust (kills only: no effect in a duel)."""
+    id = "perk.mastery.cleaver"
+
+    def on_update(self, p):
+        p.specialized.add("cleaver")
+
+    def on_target_hit(self, skill, target, part, dmg_hp, dmg_armor):
+        if target.is_alive() and dmg_hp >= 6 and is_weapon_attack(skill, "cleaver"):
+            from .actives import add_bleed
+            add_bleed(target, self.actor)
+
+
+class Mauler(Perk):
+    """Reforged perk_rf_mauler: cleaver hits dealing at least 6 HP add a bleeding stack; on every hit, 33% chance (rolled
+    in onBeforeTargetHit) that, if the target already has 3+ bleeding stacks, the hit also inflicts an injury regardless
+    of threshold."""
+    id = "perk.rf_mauler"
+
+    def __init__(self):
+        super().__init__()
+        self.pending = None
+
+    def on_before_target_hit(self, skill, target, hit):
+        self.pending = None
+        if not target.p.affected_by_injuries or self.actor.fight.rng.randint(1, 100) > 33:
+            return
+        b = target.get("effects.bleeding")
+        if b is not None and b.stacks >= 3:
+            self.pending = hit
+
+    def on_target_hit(self, skill, target, part, dmg_hp, dmg_armor):
+        hit, self.pending = self.pending, None
+        if not target.is_alive() or not is_weapon_attack(skill, "cleaver"):
+            return
+        if dmg_hp >= 6:
+            from .actives import add_bleed
+            add_bleed(target, self.actor)
+        if hit is not None and dmg_hp > 0 and hit.injuries:
+            from ..combat import apply_injury
+            import copy
+            h = copy.copy(hit)
+            h.inj_mult = 0.0001
+            before = len([s for s in target.skills if s.id.startswith("injury.")])
+            apply_injury(target, dmg_hp, h, h.injuries[1] if part == "Head" else h.injuries[0])
+            if len([s for s in target.skills if s.id.startswith("injury.")]) > before:
+                self.actor.bump("mauler_injuries")
+
+
+class CalculatedStrikes(Perk):
+    """Reforged perk_rf_calculated_strikes: Initiative x0.8; +20% damage against targets that haven't started their
+    turn this round (and aren't done)."""
+    id = "perk.rf_calculated_strikes"
+
+    def on_update(self, p):
+        p.initiative_mult *= 0.8
+
+    def on_any_skill_used(self, skill, target, p):
+        if target is not None and not target.turn_started and not target.turn_done:
+            p.damage_total_mult *= 1.2
+            p._notes = getattr(p, "_notes", []) + ["Calculated Strikes +20%"]
+
+
+class Skirmisher(Perk):
+    """Reforged perk_rf_skirmisher: Fatigue lowers Initiative half as much; + 30% of body and helmet weight as Initiative."""
+    id = "perk.rf_skirmisher"
+
+    def on_update(self, p):
+        a = self.actor
+        w = sum(-a.items[s].stamina_modifier for s in ("body", "head") if a.items[s] is not None)
+        p.fatigue_to_initiative_rate *= 0.5
+        p.initiative += int(w * 0.3)
+
+
+class SurvivalInstinct(Perk):
+    """Reforged perk_rf_survival_instinct: +2 Melee Defense per attack that misses it (max 5, reset at its turn start),
+    +5 per attack that hits it (max 2, for the battle)."""
+    id = "perk.rf_survival_instinct"
+
+    def __init__(self):
+        super().__init__()
+        self.miss = self.hits = 0
+
+    def on_missed(self, attacker, skill):
+        if attacker is not None and attacker is not self.actor and getattr(skill, "is_attack", False):
+            self.miss = min(5, self.miss + 1)
+
+    def on_before_damage_received(self, attacker, skill, hit, p):
+        if attacker is not None and attacker is not self.actor and getattr(skill, "is_attack", False) \
+                and not getattr(hit, "_si_done", False):
+            hit._si_done = True
+            self.hits = min(2, self.hits + 1)
+
+    def on_update(self, p):
+        p.melee_defense += 2 * self.miss + 5 * self.hits
+
+    def on_turn_start(self):
+        self.miss = 0
+
+
+class SmallTarget(Perk):
+    id = "perk.rf_small_target"        # Reforged perk_rf_small_target: HitChance[Head] += 10
+
+    def on_update(self, p):
+        p.head_hit_chance += 10
+
+
+class CoupDeGrace(Perk):
+    """vanilla perk_coup_de_grace ("Executioner") + NWM hook: +20% damage against injured or Controlled targets."""
+    id = "perk.coup_de_grace"
+
+    def on_any_skill_used(self, skill, target, p):
+        if target is None or not getattr(skill, "is_attack", False):
+            return
+        if any(s.id.startswith("injury.") for s in target.skills) or controlled(target):
+            p.damage_total_mult *= 1.2
+
+
 REGISTRY_ANY_WEAPON = {"perk.rf_rattle": RattleAny, "perk.rf_dismantle": DismantleAny}
 
 REGISTRY_REFORGED_ONLY = {"perk.rf_rattle": RFRattle, "perk.mastery.hammer": RFHammerMastery,
@@ -745,6 +864,8 @@ REGISTRY = {c.id: c for c in (BattleForged, Stalwart, HoldOut, BatteringRam, Men
                               HammerMastery, Ironbreaker, ConcussiveStrikes, MaceMastery, BearDown, BoneBreaker,
                               WhirlingDeath, FlailMastery, FromAllSidesPerk, FlailSpinner, CripplingStrikes, Pathfinder,
                               Fearsome, FormidableApproach, Dismemberment, ShieldBash, Captain, ShieldExpert,
-                              Duelist, PatternRecognition, RushOfBattle)}
-for _pid in ("perk.rf_battle_fervor", "perk.rf_exude_confidence", "perk.rf_mentor", "perk.rotation"):
+                              Duelist, PatternRecognition, RushOfBattle, CleaverMastery, Mauler,
+                              CalculatedStrikes, Skirmisher, SurvivalInstinct, SmallTarget, CoupDeGrace)}
+for _pid in ("perk.rf_battle_fervor", "perk.rf_exude_confidence", "perk.rf_mentor", "perk.rotation",
+             "perk.killing_frenzy", "perk.rf_bloodlust"):
     REGISTRY[_pid] = (lambda pid: (lambda: NoEffectInDuel(pid)))(_pid)

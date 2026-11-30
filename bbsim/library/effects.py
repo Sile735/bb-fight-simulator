@@ -252,3 +252,66 @@ class DentedArmor(Effect):
     def on_update(self, p):
         p.melee_skill_mult *= 0.9
         p.damage_total_mult *= 0.8
+
+
+
+class Bleeding(Effect):
+    """skills/effects/bleeding_effect.nut + Reforged hook: one effect with stacks (each new bleed adds a stack, no
+    expiry). At the end of its owner's turns: stacks x RF_BleedingEffectMult HP, armor-ignoring, in chunks of at most 10.
+    Initiative and Resolve x (1 - min(0.5, 2 * stacks / current HP)). The 3rd stack gained within one of the owner's
+    turn windows triggers a morale check."""
+    id = "effects.bleeding"
+    name = "Bleeding"
+    show_status = True
+
+    def __init__(self):
+        super().__init__()
+        self.stacks = 1
+        self.stacks_this_turn = 1
+
+    def status(self):
+        return f"Bleeding {self.stacks}"
+
+    def mult(self):
+        a = self.actor
+        debuff = min(0.5, 2 * self.stacks / max(1, a.hp)) * self.bleed_mult()
+        return max(0.0, 1.0 - debuff)
+
+    def bleed_mult(self):
+        return getattr(self.actor.base, "rf_bleeding_mult", 1.0)
+
+    def on_refresh(self):
+        from ..combat import check_morale
+        self.stacks += 1
+        self.stacks_this_turn += 1
+        a = self.actor
+        if self.stacks_this_turn == max(1, int(3 / self.bleed_mult())):
+            check_morale(a, -1, -40 * (1.0 - a.hp / a.hp_max()), "bleeding stacks")
+
+    def on_update(self, p):
+        m = self.mult()
+        p.initiative_mult *= m
+        p.bravery_mult *= m
+
+    def on_turn_start(self):
+        self.stacks_this_turn = 0
+
+    def on_turn_end(self):
+        a = self.actor
+        dmg = int(self.stacks * self.bleed_mult())
+        chunks = []
+        while dmg > 10:
+            chunks.append(10)
+            dmg -= 10
+        chunks.append(dmg)
+        total = 0
+        for d in chunks:
+            if a.hp <= 0 or d <= 0:
+                continue
+            d = max(0, round(d * a.p.dmg_recv_total))
+            a.hp -= d
+            total += d
+        if total:
+            self.log(f"    {a.name} bleeds {total} HP ({self.stacks} stacks) -> {max(0, a.hp)}")
+            if a.hp <= 0:
+                self.log(f"      {a.name} bleeds to death")

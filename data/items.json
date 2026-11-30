@@ -12915,6 +12915,9 @@
   "IsDoubleGrippable": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "MeleeWeapon",
+    "OneHanded",
     "RF_Fencing"
    ]
   },
@@ -12936,10 +12939,13 @@
   "_reach_default": true,
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "MeleeWeapon",
+   "OneHanded",
    "RF_Fencing"
   ],
   "kind": "weapon",
-  "melee": false,
+  "melee": true,
   "skills": [
    {
     "mods": {},
@@ -20466,6 +20472,8 @@
   "IsDroppedAsLoot": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "Ammo",
     "MeleeWeapon"
    ]
   },
@@ -20489,6 +20497,8 @@
   ],
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "Ammo",
    "MeleeWeapon"
   ],
   "kind": "weapon",
@@ -20971,6 +20981,9 @@
   "IsDoubleGrippable": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "MeleeWeapon",
+    "OneHanded",
     "RF_Southern"
    ]
   },
@@ -20990,10 +21003,13 @@
   ],
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "MeleeWeapon",
+   "OneHanded",
    "RF_Southern"
   ],
   "kind": "weapon",
-  "melee": false,
+  "melee": true,
   "skills": [
    {
     "mods": {
@@ -21113,6 +21129,9 @@
   "IsAgainstShields": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "MeleeWeapon",
+    "TwoHanded",
     "RF_Southern"
    ]
   },
@@ -21132,10 +21151,13 @@
   ],
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "MeleeWeapon",
+   "TwoHanded",
    "RF_Southern"
   ],
   "kind": "weapon",
-  "melee": false,
+  "melee": true,
   "skills": [
    {
     "mods": {
@@ -21168,7 +21190,7 @@
     "script": "actives/decapitate"
    }
   ],
-  "two_handed": false,
+  "two_handed": true,
   "weapon_types": [
    "Cleaver"
   ]
@@ -21191,6 +21213,9 @@
   "IsAgainstShields": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "MeleeWeapon",
+    "TwoHanded",
     "RF_Southern"
    ]
   },
@@ -21211,10 +21236,13 @@
   ],
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "MeleeWeapon",
+   "TwoHanded",
    "RF_Southern"
   ],
   "kind": "weapon",
-  "melee": false,
+  "melee": true,
   "skills": [
    {
     "mods": {
@@ -21251,7 +21279,7 @@
     "script": "actives/split_shield"
    }
   ],
-  "two_handed": false,
+  "two_handed": true,
   "weapon_types": [
    "Cleaver"
   ]
@@ -23185,6 +23213,9 @@
   "IsDoubleGrippable": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "MeleeWeapon",
+    "OneHanded",
     "RF_Southern"
    ]
   },
@@ -23204,10 +23235,13 @@
   ],
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "MeleeWeapon",
+   "OneHanded",
    "RF_Southern"
   ],
   "kind": "weapon",
-  "melee": false,
+  "melee": true,
   "skills": [
    {
     "mods": {
@@ -23327,6 +23361,9 @@
   "IsDoubleGrippable": true,
   "ItemType": {
    "flags": [
+    "Weapon",
+    "MeleeWeapon",
+    "OneHanded",
     "RF_Southern"
    ]
   },
@@ -23346,10 +23383,13 @@
   ],
   "_source": "vanilla",
   "flags": [
+   "Weapon",
+   "MeleeWeapon",
+   "OneHanded",
    "RF_Southern"
   ],
   "kind": "weapon",
-  "melee": false,
+  "melee": true,
   "skills": [
    {
     "mods": {

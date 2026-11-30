@@ -109,10 +109,13 @@ class Fight:
         p = a.p
         a.fatigue = max(0, min(a.fatigue_max(p) - 15, max(0, a.fatigue - max(0, p.fatigue_recovery))))
         a.acted_this_turn = False
+        a.turn_started = True
         a.bump("turns")
         a.emit("on_turn_start")
 
     def turn_end(self, a):  # actor.onTurnEnd
+        a.turn_started = False
+        a.turn_done = True
         a.emit("on_turn_end")
         a.ap = 0
 
@@ -131,6 +134,7 @@ class Fight:
         for rnd in range(1, self.max_rounds + 1):
             self.round = rnd
             for a in self.actors:
+                a.turn_done = False
                 if a.is_alive():
                     a.ap = a.ap_max()
                     a.emit("on_round_start")

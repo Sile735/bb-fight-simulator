@@ -101,3 +101,12 @@ def destroy_armor_worth_it(a, t, s):
     bf = (1.0 - t.armor_total() * 0.0005) if t.has("perk.battle_forged") else 1.0
     expected = (p.damage_min + p.damage_max) / 2.0 * p.damage_armor_mult * p.damage_total_mult * bf
     return armor > expected
+
+
+def decapitate_worth_it(a, t, s):
+    """ai_attack_decapitate.getBestTarget gates (Decapitate scores 150 vs 130 for a normal attack): target at <= 80% HP,
+    more HP than an average regular hit, and not both body and head armor >= 100."""
+    p = a.p
+    avg = (p.damage_min + p.damage_max) / 2.0 * p.damage_regular_mult * p.damage_total_mult
+    return (t.hp / float(t.hp_max()) <= 0.8 and t.hp > avg
+            and not (t.armor("Body") >= 100 and t.armor("Head") >= 100))

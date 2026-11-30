@@ -18,6 +18,7 @@ class Props:
         self.bravery_mult = 1.0
         self.initiative = 0
         self.initiative_mult = 1.0
+        self.fatigue_to_initiative_rate = 1.0       # FatigueToInitiativeRate (Skirmisher: x0.5)
         self.melee_skill = 0
         self.melee_skill_mult = 1.0
         self.melee_defense = 0

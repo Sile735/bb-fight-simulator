@@ -24,10 +24,10 @@ Re-verify everything below when any of these change.
 |---|---|
 | Brother | `hedge_knight_l11` (80 HP, 120 Fat, 50 Res, 90 Ini, 85 MS, 25 MD; Coat of Plates 320 + Full Helm 300) |
 | Builds | `2h_hammer` (NWM), `2h_hammer_rf` (Reforged without NWM), `2h_mace` (NWM), `2h_flail` (Reforged) |
-| Enemies | `orc_warrior:heavy_axe`, `orc_warlord:axe_shield` (HYPOTHETICAL loadout: a normal Reforged Warlord always carries a 2H weapon), `knight:warhammer` (shield/armor/helmet rolled as in game; no armor attachments), `unhold_frost_armored:default` (the in-game "Armored Unhold": Frost Unhold, 600 HP, natural armor 90/90 + heavy unhold armor 400/400) |
+| Enemies | `orc_warrior:heavy_axe`, `orc_warlord:axe_shield` (HYPOTHETICAL loadout: a normal Reforged Warlord always carries a 2H weapon), `knight:warhammer` (shield/armor/helmet rolled as in game; no armor attachments), `nomad_executioner:scimitar` (Two-Handed Scimitar; armor/helmet rolled as in game), `unhold_frost_armored:default` (the in-game "Armored Unhold": Frost Unhold, 600 HP, natural armor 90/90 + heavy unhold armor 400/400) |
 | What-if brother | `hedge_knight_l11_nomorale`: same stats, never makes morale checks (to compare weapons against enemies that rout him) |
-| Skills | Batter, Destroy Armor, Warcry, Smite, Shatter, Pummel, Deep Impact (Reforged), Cudgel, Pound, Chop, Shieldwall, Smash Shield, Recover, Sweeping Strike, Unstoppable Charge |
-| Perks | Battle Forged, Stalwart, Hold Out, Battering Ram, Menacing, Orc racial, Dismantle, Axe Mastery; NWM Rattle, Hammer Mastery, Ironbreaker, Concussive Strikes, Mace Mastery (+ Bear Down), Bone Breaker; Reforged Rattle, Hammer Mastery, Deep Impact, Whirling Death, Flail Mastery (+ From All Sides), Flail Spinner; Crippling Strikes, Pathfinder, Fearsome (Reforged), Formidable Approach (+ manager), Rattle/Dismantle without weapon requirements, Unhold racial, Dismemberment, Warcry (skill), Shield Bash and Captain (no effect in a duel), Shield Expert, Duelist (Reforged), Pattern Recognition, The Rush of Battle, Dented Armor; Battle Fervor / Exude Confidence / Mentor / Rotation registered as no effect in a duel |
+| Skills | Cleave, Decapitate, Batter, Destroy Armor, Warcry, Smite, Shatter, Pummel, Deep Impact (Reforged), Cudgel, Pound, Chop, Shieldwall, Smash Shield, Recover, Sweeping Strike, Unstoppable Charge |
+| Perks | Battle Forged, Stalwart, Hold Out, Battering Ram, Menacing, Orc racial, Dismantle, Axe Mastery; NWM Rattle, Hammer Mastery, Ironbreaker, Concussive Strikes, Mace Mastery (+ Bear Down), Bone Breaker; Reforged Rattle, Hammer Mastery, Deep Impact, Whirling Death, Flail Mastery (+ From All Sides), Flail Spinner; Crippling Strikes, Pathfinder, Fearsome (Reforged), Formidable Approach (+ manager), Rattle/Dismantle without weapon requirements, Unhold racial, Dismemberment, Warcry (skill), Shield Bash and Captain (no effect in a duel), Shield Expert, Duelist (Reforged), Pattern Recognition, The Rush of Battle, Dented Armor; Cleaver Mastery, Mauler, Calculated Strikes, Skirmisher, Survival Instinct, Small Target, Coup de Grace (NWM), Reforged stacking Bleeding; Battle Fervor / Exude Confidence / Mentor / Rotation / Killing Frenzy / Bloodlust registered as no effect in a duel |
 | Engine | natural armor (BaseProperties.Armor), ThreatOnHit, BonusPerReachAdvantage, turn-order Initiative bonus, Stunned, knock back, movement events |
 
 ### Not modeled yet (each flagged in results when it would matter)
@@ -35,6 +35,7 @@ Re-verify everything below when any of these change.
 - **Stun from weapon skills:** the Stunned effect now exists, but Strike Down, Pound's 30% stun, Thresh, Knock Out and
   Knock Over don't apply it yet.
 - **Armored Unhold AI:** Fling Back is not used.
+- **Nomad Executioner:** never uses Throw Dirt.
 - **Knight:** no armor attachments (Reforged gives 20% of Knights one); never uses Knock Back, Rotation or Cover Ally. Its Batter / Destroy Armor choice follows the game AI's gates, not the full score comparison.
 - **Reforged Double Grip:** per-weapon-type bonuses for one-handed weapons with an empty off-hand.
 - **One-handed riders:**
