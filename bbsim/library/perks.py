@@ -166,7 +166,7 @@ class HammerMastery(Perk):
 class Ironbreaker(Perk):
     """NWM hooks/skills/perks/perk_rf_deep_impact.nut (replaces Deep Impact). After a full armor break, the next
     eligible hammer skill costs 3 AP less, 50% damage, 50% Fatigue. Once per turn. 2H hammers gain Pummel.
-    NWM 0.3.6: every full armor break also deals round(armor damage x 20%) to HP, ignoring armor, on the same body
+    NWM 0.3.7: every full armor break also deals round(armor damage x 25%) to HP, ignoring armor, on the same body
     part (x the attacker's head multiplier on the head), after the hit is fully resolved (scheduled with the break
     sound). No injury, no fatality; morale check on damage as usual. Additional Fur Padding on body armor stops it."""
     id = "perk.rf_deep_impact"

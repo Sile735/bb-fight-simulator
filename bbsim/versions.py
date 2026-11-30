@@ -8,7 +8,7 @@ VERSIONS = {
     "msu": "1.9.0",
     "modular_vanilla": "0.9.2",
     "reforged": "0.9.3",
-    "nwm": "0.3.6",
+    "nwm": "0.3.7",
 }
 
 # Short tag used in notebook and result file names

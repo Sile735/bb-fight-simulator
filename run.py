@@ -9,7 +9,7 @@ Output (results/):  <battle>.fights.csv   one row per fight
                     <battle>.rounds.csv   state at the end of every round (long format)
                     <battle>.hits.csv     every landed brother hit
 <battle> = <brother>__<builds>_vs_<enemies>__<version tag>, e.g.
-  hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.6
+  hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.7
 --notebook also writes notebooks/<battle>.ipynb (charts with 95% CI) and runs it.
 """
 import argparse
