@@ -27,6 +27,9 @@ BROTHERS = {
     "hedge_knight_l11": dict(
         label="Hedge Knight L11", hp=80, stamina=120, bravery=50, initiative=90, melee_skill=85, melee_defense=25,
         body="armor/coat_of_plates", head="helmets/full_helm"),
+    "hedge_knight_l11_ms100_md35": dict(
+        label="Hedge Knight L11 (100 MS, 35 MD)", hp=80, stamina=120, bravery=50, initiative=90, melee_skill=100,
+        melee_defense=35, body="armor/coat_of_plates", head="helmets/full_helm"),
     # WHAT-IF variant (not a real brother): same stats, but never makes morale checks (MoraleState.Ignore), so a
     # fight only ends when someone dies. Use it to compare weapons against enemies that would rout him.
     "hedge_knight_l11_nomorale": dict(
