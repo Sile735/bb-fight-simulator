@@ -34,6 +34,9 @@ HEAD, BODY = "Head", "Body"
 
 # NWM 0.3.6+ Ironbreaker (20% in 0.3.6, 25% from 0.3.7): a full armor break deals this share of the hit's armor damage to HP (0 = NWM 0.3.5)
 NWM_IRONBREAKER_BREAK_DAMAGE_PCT = 0.25
+
+# What-if switch (run.py --always-hit): every attack that rolls to hit connects (hit chance 100%). Not a game rule.
+ALWAYS_HIT = False
 PADDING_UPGRADE_IDS = ("armor_upgrade.additional_padding",)
 
 # Compatibility switch for the regression test against the legacy single-file simulator: the legacy code did not

@@ -31,6 +31,11 @@ class Hit:
         self.notes = []
 
 
+def ALWAYS_HIT_ON():
+    from . import const
+    return const.ALWAYS_HIT
+
+
 def hit_chance(att, target, skill, pu=None, pd=None):  # MV_getHitchance (melee, same level)
     pu = pu or att.props_for_use(skill, target)
     pd = pd or target.props_for_defense(att, skill)
@@ -47,6 +52,8 @@ def attack(att, target, skill, free=False):
     pu = att.props_for_use(skill, target)
     pd = target.props_for_defense(att, skill)
     chance, ms, d = hit_chance(att, target, skill, pu, pd)
+    if ALWAYS_HIT_ON():
+        chance = 100                                  # what-if: every attack connects
     r = rng.randint(1, 100)
     tag = getattr(pu, "_log_tag", "")
     reach_note = getattr(pu, "_reach_bonus", 0)

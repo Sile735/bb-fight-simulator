@@ -8,6 +8,9 @@ Examples
 Output (results/):  <battle>.fights.csv   one row per fight
                     <battle>.rounds.csv   state at the end of every round (long format)
                     <battle>.hits.csv     every landed brother hit
+                    <battle>.track.csv    enemy HP/armor after every landed brother attack (with its turn)
+--always-hit: what-if where every attack of both sides connects and nobody checks morale (fights go to a kill);
+  the battle name gets "_alwayshit" and --notebook writes the simpler hits/turns-to-kill notebook.
 <battle> = <brother>__<builds>_vs_<enemies>__<version tag>, e.g.
   hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.7
 --notebook also writes notebooks/<battle>.ipynb (charts with 95% CI) and runs it.
@@ -39,8 +42,9 @@ def parse_enemies(s):
     return out
 
 
-def battle_name(brother, builds, enemies):
-    return f"{brother}__{'-'.join(builds)}_vs_{'-'.join(f'{k}-{v}' for k, v in enemies)}__{VERSION_TAG}"
+def battle_name(brother, builds, enemies, always_hit=False):
+    mode = "_alwayshit" if always_hit else ""
+    return f"{brother}__{'-'.join(builds)}_vs_{'-'.join(f'{k}-{v}' for k, v in enemies)}{mode}__{VERSION_TAG}"
 
 
 def outcome(f):
@@ -51,8 +55,8 @@ def outcome(f):
     return "draw"
 
 
-def simulate(brother, builds, enemies, runs, seed0, allow_incomplete=False):
-    fights, rounds, hits = [], [], []
+def simulate(brother, builds, enemies, runs, seed0, allow_incomplete=False, always_hit=False):
+    fights, rounds, hits, track = [], [], [], []
     for key, variant in enemies:
         status = ENEMIES[key].get("status", {}).get(variant, "unverified")
         if status != "verified" and not allow_incomplete:
@@ -60,7 +64,7 @@ def simulate(brother, builds, enemies, runs, seed0, allow_incomplete=False):
         for build in builds:
             for i in range(runs):
                 s = seed0 + i
-                f = duel(build, key, variant, s, brother=brother)
+                f = duel(build, key, variant, s, brother=brother, no_morale=always_hit)
                 b, o = f.bro, f.foe
                 row = dict(version=VERSION_TAG, brother=brother, build=build, build_label=BUILDS[build]["label"],
                            enemy=key, variant=variant, enemy_label=ENEMIES[key]["label"], seed=s,
@@ -86,7 +90,9 @@ def simulate(brother, builds, enemies, runs, seed0, allow_incomplete=False):
                 for n, (dhp, darm, part, free) in enumerate(b.stats.get("hit_log", [])):
                     hits.append(dict(build=build, enemy=key, variant=variant, seed=s, n=n + 1, dmg_hp=dhp,
                                      dmg_armor=round(darm, 2), part=part, free=int(free)))
-    return fights, rounds, hits
+                for t in f.track:
+                    track.append(dict(build=build, enemy=key, variant=variant, seed=s, outcome=row["outcome"], **t))
+    return fights, rounds, hits, track
 
 
 def write_csv(path, rows):
@@ -106,6 +112,7 @@ def main():
     ap.add_argument("--log-seed", type=int, help="print one fully logged fight (first build and enemy) and exit")
     ap.add_argument("--notebook", action="store_true", help="also write and execute notebooks/<battle>.ipynb")
     ap.add_argument("--allow-incomplete", action="store_true")
+    ap.add_argument("--always-hit", action="store_true", help="what-if: every attack hits, no morale (see above)")
     ap.add_argument("--list", action="store_true")
     a = ap.parse_args()
     if a.list:
@@ -121,18 +128,23 @@ def main():
         if b not in BUILDS:
             sys.exit(f"Unknown build '{b}'. Known: {', '.join(BUILDS)}")
     enemies = parse_enemies(a.enemies)
+    if a.always_hit:
+        bbsim.const.ALWAYS_HIT = True
     if a.log_seed is not None:
-        f = duel(builds[0], enemies[0][0], enemies[0][1], a.log_seed, brother=a.brother, log=True)
+        f = duel(builds[0], enemies[0][0], enemies[0][1], a.log_seed, brother=a.brother, log=True,
+                 no_morale=a.always_hit)
         print("\n".join(f.lines))
         return
     t = time.time()
-    fights, rounds, hits = simulate(a.brother, builds, enemies, a.runs, a.seed, a.allow_incomplete)
-    name = battle_name(a.brother, builds, enemies)
+    fights, rounds, hits, track = simulate(a.brother, builds, enemies, a.runs, a.seed, a.allow_incomplete,
+                                           a.always_hit)
+    name = battle_name(a.brother, builds, enemies, a.always_hit)
     os.makedirs(os.path.join(ROOT, "results"), exist_ok=True)
     base = os.path.join(ROOT, "results", name)
     write_csv(base + ".fights.csv", fights)
     write_csv(base + ".rounds.csv", rounds)
     write_csv(base + ".hits.csv", hits)
+    write_csv(base + ".track.csv", track)
     print(f"{len(fights)} fights in {time.time() - t:.1f}s -> results/{name}.*.csv")
     for b in builds:
         for k, v in enemies:
@@ -143,7 +155,10 @@ def main():
     if nm:
         print("NOT MODELED in some fights:", " | ".join(nm))
     if a.notebook:
-        from tools.make_notebook import make_notebook
+        if a.always_hit:
+            from tools.make_hits_notebook import make_hits_notebook as make_notebook
+        else:
+            from tools.make_notebook import make_notebook
         path = make_notebook(name, execute=True)
         print("notebook:", os.path.relpath(path, ROOT))
 

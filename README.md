@@ -9,6 +9,7 @@ Simulates 1-on-1 fights under **Battle Brothers 1.5.2.3 + MSU 1.9.0 + Modular Va
 python run.py --list                                              # brothers, builds, enemies (+ verification status)
 python run.py --builds 2h_hammer,2h_hammer_rf --enemies orc_warrior:heavy_axe --runs 1000 --notebook
 python run.py --builds 2h_mace --enemies orc_warrior:heavy_axe --log-seed 7      # one fight, fully logged
+python run.py --builds 2h_hammer,2h_mace --enemies orc_warrior:heavy_axe --runs 1000 --always-hit --notebook  # every attack hits, no morale: hits/turns to kill
 python tests/test_regression.py                                   # engine vs the original single-file simulator
 python tools/extract_game_data.py                                 # rebuild data/*.json from game + mod scripts
 ```

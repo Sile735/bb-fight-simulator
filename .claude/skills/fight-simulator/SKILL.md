@@ -34,6 +34,7 @@ and `ROADMAP.md` what is verified and what is not modeled.
 cd D:/Code/battle_brothers/fight_simulation
 python run.py --list                                    # brothers, builds, enemies:variants and their status
 python run.py --builds 2h_hammer,2h_mace,2h_flail --enemies knight:warhammer --log-seed 1   # one logged fight (first build)
+python run.py --builds 2h_hammer,2h_mace --enemies orc_warrior:heavy_axe --runs 1000 --always-hit --notebook   # what-if: every attack hits, no morale -> hits/turns-to-kill notebook
 python run.py --builds 2h_hammer,2h_mace,2h_flail --enemies knight:warhammer --runs 1000 --notebook
 python run.py --brother hedge_knight_l11_nomorale ...   # what-if: brother never checks morale (fights to death)
 ```

@@ -22,6 +22,7 @@ class Fight:
         self.round = 0
         self.winner = None
         self.history = []
+        self.track = []                   # after every landed brother attack: (hits, turns, round, foe hp, armor...)
         for a in actors:
             a.fight = self
 
@@ -57,8 +58,14 @@ class Fight:
             actor.change_fatigue(skill.fatigue_cost())
         actor.acted_this_turn = True
         actor.emit("on_before_any_skill_executed", skill, target, free)
+        hits_before = actor.stats.get("hits", 0)
         ok = skill.on_use(target, free)
-        actor.emit("on_any_skill_executed", skill, target, free)
+        actor.emit("on_any_skill_executed", skill, target, free)   # Ironbreaker's break damage lands here
+        foe = getattr(self, "foe", None)
+        if actor is getattr(self, "bro", None) and foe is not None and actor.stats.get("hits", 0) > hits_before:
+            self.track.append(dict(hit=actor.stats["hits"], turn=actor.stats.get("turns", 0), round=self.round,
+                                   foe_hp=max(0, foe.hp), foe_head=round(foe.armor("Head"), 2),
+                                   foe_body=round(foe.armor("Body"), 2)))
         if skill.is_attack:
             self.log(f"      -> {actor.name}: AP {actor.ap}  Fat {actor.fatigue}/{actor.fatigue_max()}")
         actor.emit("on_any_skill_executed_fully", skill, target, free)
