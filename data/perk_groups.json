@@ -1,0 +1,891 @@
+{
+ "pg.rf_agile": {
+  "file": "pg_rf_agile.nut",
+  "tree": [
+   [
+    "perk.pathfinder"
+   ],
+   [
+    "perk.anticipation"
+   ],
+   [],
+   [
+    "perk.rf_death_dealer"
+   ],
+   [
+    "perk.footwork"
+   ],
+   [
+    "perk.head_hunter"
+   ],
+   [
+    "perk.battle_flow"
+   ]
+  ]
+ },
+ "pg.rf_always_1": {
+  "file": "pg_rf_always_1.nut",
+  "tree": [
+   [
+    "perk.bags_and_belts"
+   ]
+  ]
+ },
+ "pg.rf_axe": {
+  "file": "pg_rf_axe.nut",
+  "tree": [
+   [],
+   [
+    "perk.rf_dismantle"
+   ],
+   [],
+   [
+    "perk.mastery.axe"
+   ],
+   [],
+   [
+    "perk.rf_dismemberment"
+   ],
+   []
+  ]
+ },
+ "pg.rf_bow": {
+  "file": "pg_rf_bow.nut",
+  "tree": [
+   [
+    "perk.rf_target_practice"
+   ],
+   [],
+   [],
+   [
+    "perk.mastery.bow"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_trick_shooter"
+   ]
+  ]
+ },
+ "pg.rf_cleaver": {
+  "file": "pg_rf_cleaver.nut",
+  "tree": [
+   [],
+   [
+    "perk.rf_sanguinary"
+   ],
+   [],
+   [
+    "perk.mastery.cleaver"
+   ],
+   [],
+   [
+    "perk.rf_mauler"
+   ],
+   []
+  ]
+ },
+ "pg.rf_cleaver_enemy": {
+  "file": "enemy\\pg_rf_cleaver_enemy.nut",
+  "tree": [
+   [
+    "perk.crippling_strikes"
+   ],
+   [],
+   [],
+   [
+    "perk.mastery.cleaver"
+   ],
+   [],
+   [
+    "perk.rf_mauler"
+   ],
+   []
+  ]
+ },
+ "pg.rf_crossbow": {
+  "file": "pg_rf_crossbow.nut",
+  "tree": [
+   [
+    "perk.rf_steady_brace"
+   ],
+   [],
+   [],
+   [
+    "perk.mastery.crossbow"
+   ],
+   [
+    "perk.rf_iron_sights"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.rf_dagger": {
+  "file": "pg_rf_dagger.nut",
+  "tree": [
+   [
+    "perk.rf_between_the_ribs"
+   ],
+   [],
+   [],
+   [
+    "perk.mastery.dagger"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_swift_stabs"
+   ]
+  ]
+ },
+ "pg.rf_fast": {
+  "file": "pg_rf_fast.nut",
+  "tree": [
+   [
+    "perk.nine_lives"
+   ],
+   [
+    "perk.quick_hands"
+   ],
+   [],
+   [
+    "perk.rf_dynamic_duo"
+   ],
+   [
+    "perk.rf_calculated_strikes"
+   ],
+   [
+    "perk.overwhelm"
+   ],
+   [
+    "perk.rf_combo"
+   ]
+  ]
+ },
+ "pg.rf_flail": {
+  "file": "pg_rf_flail.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_whirling_death"
+   ],
+   [
+    "perk.mastery.flail"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_flail_spinner"
+   ]
+  ]
+ },
+ "pg.rf_hammer": {
+  "file": "pg_rf_hammer.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_rattle"
+   ],
+   [
+    "perk.mastery.hammer"
+   ],
+   [],
+   [
+    "perk.rf_deep_impact"
+   ],
+   []
+  ]
+ },
+ "pg.rf_heavy_armor": {
+  "file": "pg_rf_heavy_armor.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.brawny"
+   ],
+   [],
+   [
+    "perk.rf_bulwark"
+   ],
+   [
+    "perk.battle_forged"
+   ],
+   []
+  ]
+ },
+ "pg.rf_knave": {
+  "file": "pg_rf_knave.nut",
+  "tree": [
+   [
+    "perk.rf_tricksters_purses"
+   ],
+   [
+    "perk.rf_cheap_trick"
+   ],
+   [],
+   [
+    "perk.rf_ghostlike"
+   ],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.rf_laborer": {
+  "file": "pg_rf_laborer.nut",
+  "tree": [
+   [
+    "perk.rf_fruits_of_labor"
+   ],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_wears_it_well"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.rf_light_armor": {
+  "file": "pg_rf_light_armor.nut",
+  "tree": [
+   [],
+   [
+    "perk.relentless"
+   ],
+   [
+    "perk.dodge"
+   ],
+   [],
+   [],
+   [
+    "perk.nimble"
+   ],
+   []
+  ]
+ },
+ "pg.rf_mace": {
+  "file": "pg_rf_mace.nut",
+  "tree": [
+   [],
+   [
+    "perk.rf_concussive_strikes"
+   ],
+   [],
+   [
+    "perk.mastery.mace"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_bone_breaker"
+   ]
+  ]
+ },
+ "pg.rf_medium_armor": {
+  "file": "pg_rf_medium_armor.nut",
+  "tree": [
+   [],
+   [
+    "perk.rf_skirmisher"
+   ],
+   [
+    "perk.dodge"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_poise"
+   ],
+   []
+  ]
+ },
+ "pg.rf_militia": {
+  "file": "pg_rf_militia.nut",
+  "tree": [
+   [
+    "perk.rf_phalanx"
+   ],
+   [
+    "perk.rf_strength_in_numbers"
+   ],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.rf_noble": {
+  "file": "pg_rf_noble.nut",
+  "tree": [
+   [
+    "perk.rf_family_pride"
+   ],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_command"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.rf_pauper": {
+  "file": "pg_rf_pauper.nut",
+  "tree": [
+   [
+    "perk.rf_promised_potential"
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.rf_polearm": {
+  "file": "pg_rf_polearm.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_leverage"
+   ],
+   [
+    "perk.mastery.polearm"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_long_reach"
+   ]
+  ]
+ },
+ "pg.rf_power": {
+  "file": "pg_rf_power.nut",
+  "tree": [
+   [
+    "perk.crippling_strikes"
+   ],
+   [
+    "perk.rf_vigorous_assault"
+   ],
+   [
+    "perk.rotation"
+   ],
+   [],
+   [
+    "perk.rf_sweeping_strikes"
+   ],
+   [],
+   [
+    "perk.rf_formidable_approach"
+   ]
+  ]
+ },
+ "pg.rf_raider": {
+  "file": "pg_rf_raider.nut",
+  "tree": [
+   [
+    "perk.rf_menacing"
+   ],
+   [
+    "perk.rf_bully"
+   ],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.rf_ranged": {
+  "file": "pg_rf_ranged.nut",
+  "tree": [
+   [],
+   [
+    "perk.rf_entrenched"
+   ],
+   [
+    "perk.bullseye"
+   ],
+   [],
+   [
+    "perk.rf_nailed_it"
+   ],
+   [
+    "perk.overwhelm"
+   ],
+   []
+  ]
+ },
+ "pg.rf_shield": {
+  "file": "pg_rf_shield.nut",
+  "tree": [
+   [
+    "perk.rf_exploit_opening"
+   ],
+   [
+    "perk.rf_phalanx"
+   ],
+   [
+    "perk.shield_expert"
+   ],
+   [
+    "perk.rf_line_breaker"
+   ],
+   [
+    "perk.rf_rebuke"
+   ],
+   [
+    "perk.duelist"
+   ],
+   []
+  ]
+ },
+ "pg.rf_soldier": {
+  "file": "pg_rf_soldier.nut",
+  "tree": [
+   [],
+   [
+    "perk.rf_exude_confidence"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_pattern_recognition"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.rf_spear": {
+  "file": "pg_rf_spear.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_through_the_gaps"
+   ],
+   [
+    "perk.mastery.spear"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_king_of_all_weapons"
+   ]
+  ]
+ },
+ "pg.rf_swift": {
+  "file": "pg_rf_swift.nut",
+  "tree": [
+   [
+    "perk.fast_adaption"
+   ],
+   [
+    "perk.rf_vigorous_assault"
+   ],
+   [],
+   [
+    "perk.rf_offhand_training"
+   ],
+   [
+    "perk.rf_double_strike"
+   ],
+   [
+    "perk.duelist"
+   ],
+   []
+  ]
+ },
+ "pg.rf_sword": {
+  "file": "pg_rf_sword.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_tempo"
+   ],
+   [
+    "perk.mastery.sword"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_en_garde"
+   ]
+  ]
+ },
+ "pg.rf_swordmaster": {
+  "file": "pg_rf_swordmaster.nut",
+  "tree": [
+   [],
+   [],
+   [],
+   [
+    "perk.rf_swordmaster_blade_dancer",
+    "perk.rf_swordmaster_metzger",
+    "perk.rf_swordmaster_juggernaut",
+    "perk.rf_swordmaster_versatile_swordsman",
+    "perk.rf_swordmaster_precise",
+    "perk.rf_swordmaster_reaper"
+   ],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.rf_tactician": {
+  "file": "pg_rf_tactician.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_shield_sergeant"
+   ],
+   [
+    "perk.rf_onslaught"
+   ],
+   [
+    "perk.rf_hold_steady"
+   ],
+   [],
+   [
+    "perk.rf_blitzkrieg"
+   ]
+  ]
+ },
+ "pg.rf_throwing": {
+  "file": "pg_rf_throwing.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_hybridization"
+   ],
+   [
+    "perk.mastery.throwing"
+   ],
+   [
+    "perk.rf_opportunist"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.rf_tough": {
+  "file": "pg_rf_tough.nut",
+  "tree": [
+   [
+    "perk.colossus"
+   ],
+   [
+    "perk.hold_out"
+   ],
+   [
+    "perk.taunt"
+   ],
+   [],
+   [
+    "perk.rf_vanquisher"
+   ],
+   [
+    "perk.rf_second_wind"
+   ],
+   [
+    "perk.killing_frenzy"
+   ]
+  ]
+ },
+ "pg.rf_trained": {
+  "file": "pg_rf_trained.nut",
+  "tree": [
+   [],
+   [
+    "perk.quick_hands"
+   ],
+   [
+    "perk.rotation"
+   ],
+   [
+    "perk.rf_vigilant"
+   ],
+   [
+    "perk.underdog"
+   ],
+   [
+    "perk.rf_finesse"
+   ],
+   [
+    "perk.rf_weapon_master"
+   ]
+  ]
+ },
+ "pg.rf_trapper": {
+  "file": "pg_rf_trapper.nut",
+  "tree": [
+   [],
+   [],
+   [
+    "perk.rf_angler"
+   ],
+   [
+    "perk.rf_offhand_training"
+   ],
+   [
+    "perk.rf_kingfisher"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.rf_unstoppable": {
+  "file": "pg_rf_unstoppable.nut",
+  "tree": [
+   [
+    "perk.adrenaline"
+   ],
+   [
+    "perk.coup_de_grace"
+   ],
+   [],
+   [
+    "perk.rf_the_rush_of_battle"
+   ],
+   [
+    "perk.lone_wolf"
+   ],
+   [
+    "perk.rf_unstoppable"
+   ],
+   []
+  ]
+ },
+ "pg.rf_vicious": {
+  "file": "pg_rf_vicious.nut",
+  "tree": [
+   [
+    "perk.rf_small_target"
+   ],
+   [
+    "perk.backstabber"
+   ],
+   [
+    "perk.rf_between_the_eyes"
+   ],
+   [
+    "perk.rf_battle_fervor"
+   ],
+   [
+    "perk.berserk"
+   ],
+   [],
+   [
+    "perk.fearsome"
+   ]
+  ]
+ },
+ "pg.rf_vigorous": {
+  "file": "pg_rf_vigorous.nut",
+  "tree": [
+   [
+    "perk.rf_survival_instinct"
+   ],
+   [
+    "perk.steel_brow"
+   ],
+   [
+    "perk.fortified_mind"
+   ],
+   [
+    "perk.rf_decisive"
+   ],
+   [],
+   [
+    "perk.rf_fresh_and_furious"
+   ],
+   [
+    "perk.indomitable"
+   ]
+  ]
+ },
+ "pg.rf_wildling": {
+  "file": "pg_rf_wildling.nut",
+  "tree": [
+   [
+    "perk.pathfinder"
+   ],
+   [
+    "perk.rf_bestial_vigor"
+   ],
+   [],
+   [],
+   [
+    "perk.rf_savage_strength"
+   ],
+   [
+    "perk.rf_feral_rage"
+   ],
+   []
+  ]
+ },
+ "pg.special.rf_back_to_basics": {
+  "file": "special\\pg_special_rf_back_to_basics.nut",
+  "tree": [
+   [],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_back_to_basics"
+   ],
+   [],
+   []
+  ]
+ },
+ "pg.special.rf_discovered_talent": {
+  "file": "special\\pg_special_rf_discovered_talent.nut",
+  "tree": [
+   [
+    "perk.rf_discovered_talent"
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.special.rf_fencer": {
+  "file": "special\\pg_special_rf_fencer.nut",
+  "tree": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_fencer"
+   ]
+  ]
+ },
+ "pg.special.rf_gifted": {
+  "file": "special\\pg_special_rf_gifted.nut",
+  "tree": [
+   [
+    "perk.gifted"
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.special.rf_leadership": {
+  "file": "special\\pg_special_rf_leadership.nut",
+  "tree": [
+   [
+    "perk.rf_supporter"
+   ],
+   [
+    "perk.rally_the_troops"
+   ],
+   [
+    "perk.fortified_mind"
+   ],
+   [
+    "perk.mastery.polearm"
+   ],
+   [
+    "perk.rf_command"
+   ],
+   [],
+   [
+    "perk.inspiring_presence"
+   ]
+  ]
+ },
+ "pg.special.rf_man_of_steel": {
+  "file": "special\\pg_special_rf_man_of_steel.nut",
+  "tree": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_man_of_steel"
+   ]
+  ]
+ },
+ "pg.special.rf_marksmanship": {
+  "file": "special\\pg_special_rf_marksmanship.nut",
+  "tree": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_marksmanship"
+   ]
+  ]
+ },
+ "pg.special.rf_professional": {
+  "file": "special\\pg_special_rf_professional.nut",
+  "tree": [
+   [
+    "perk.rf_professional"
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "pg.special.rf_rising_star": {
+  "file": "special\\pg_special_rf_rising_star.nut",
+  "tree": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "perk.rf_rising_star"
+   ]
+  ]
+ },
+ "pg.special.rf_student": {
+  "file": "special\\pg_special_rf_student.nut",
+  "tree": [
+   [
+    "perk.student"
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ }
+}

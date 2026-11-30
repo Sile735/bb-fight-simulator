@@ -1,0 +1,3246 @@
+{
+ "Alp": {
+  "ActionPoints": 10,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 100,
+  "Initiative": 60,
+  "MeleeDefense": 10,
+  "MeleeSkill": 0,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "TeleportFrame": 0,
+  "TeleportTargets": [],
+  "Vision": 7,
+  "XP": 300,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Arbalester": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 110,
+  "MeleeDefense": 5,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 70,
+  "Stamina": 100,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "Assassin": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 85,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 150,
+  "MeleeDefense": 20,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 70,
+  "Stamina": 125,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "BanditLeader": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 100,
+  "Initiative": 125,
+  "MeleeDefense": 20,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 45,
+  "Stamina": 130,
+  "XP": 400,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "BanditMarauder": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 115,
+  "Initiative": 115,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 65,
+  "Stamina": 130,
+  "XP": 300,
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "BanditMarksman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 110,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 65,
+  "Stamina": 105,
+  "XP": 225,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "BanditPoacher": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 55,
+  "Initiative": 95,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 50,
+  "Stamina": 95,
+  "XP": 175,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "BanditRaider": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 72,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 60,
+  "Stamina": 125,
+  "XP": 300,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "BanditThug": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 55,
+  "Initiative": 95,
+  "MeleeDefense": 0,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 95,
+  "XP": 150,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "BarbarianBeastmaster": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 55,
+  "Stamina": 120,
+  "XP": 250,
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "BarbarianChampion": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 130,
+  "Initiative": 115,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 60,
+  "Stamina": 140,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_barbarians.nut"
+  ],
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "BarbarianChosen": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 110,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 200,
+  "Initiative": 130,
+  "MeleeDefense": 25,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 65,
+  "Stamina": 200,
+  "XP": 625,
+  "_reforged": [
+   "hooks/config/faction_barbarians.nut"
+  ],
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "BarbarianDrummer": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 90,
+  "Initiative": 90,
+  "MeleeDefense": 15,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 40,
+  "Stamina": 150,
+  "XP": 250,
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "BarbarianMadman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 160,
+  "Initiative": 115,
+  "MeleeDefense": 10,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 200,
+  "XP": 500,
+  "_reforged": [
+   "hooks/config/faction_barbarians.nut"
+  ],
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "BarbarianMarauder": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 120,
+  "Initiative": 115,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 60,
+  "Stamina": 130,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_barbarians.nut"
+  ],
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "BarbarianThrall": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 115,
+  "MeleeDefense": 0,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 175,
+  "_reforged": [
+   "hooks/config/faction_barbarians.nut"
+  ],
+  "_source": "vanilla config/faction_barbarians.nut"
+ },
+ "Billman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 100,
+  "MeleeDefense": 10,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 50,
+  "Stamina": 100,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "BountyHunter": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 65,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 120,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 60,
+  "Stamina": 125,
+  "XP": 300,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "BountyHunterRanged": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 65,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 60,
+  "Initiative": 125,
+  "MeleeDefense": 10,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 70,
+  "Stamina": 115,
+  "XP": 250,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "CaravanGuard": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 40,
+  "Stamina": 130,
+  "XP": 200,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "CaravanHand": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 100,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 30,
+  "Stamina": 120,
+  "XP": 125,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Conscript": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 55,
+  "Initiative": 110,
+  "MeleeDefense": 0,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "Councilman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 100,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 30,
+  "Stamina": 120,
+  "XP": 150,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Cultist": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 40,
+  "Stamina": 110,
+  "XP": 150,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "DesertDevil": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 90,
+  "Initiative": 125,
+  "MeleeDefense": 50,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 50,
+  "Stamina": 130,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "DesertStalker": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 140,
+  "MeleeDefense": 15,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 85,
+  "Stamina": 135,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "Direwolf": {
+  "ActionPoints": 12,
+  "Armor": [
+   30,
+   30
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 130,
+  "Initiative": 150,
+  "MeleeDefense": 15,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 180,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Donkey": {
+  "ActionPoints": 1,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 180,
+  "Initiative": 50,
+  "MeleeDefense": -30,
+  "MeleeSkill": 1,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -10,
+  "RangedSkill": 1,
+  "Stamina": 200,
+  "XP": 50,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Engineer": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 100,
+  "MeleeDefense": 0,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 150,
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "Envoy": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 50,
+  "Initiative": 100,
+  "MeleeDefense": 0,
+  "MeleeSkill": 40,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 30,
+  "Stamina": 100,
+  "XP": 0,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Executioner": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 170,
+  "Initiative": 115,
+  "MeleeDefense": 30,
+  "MeleeSkill": 85,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 160,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "FaultFinder": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 75,
+  "FatigueEffectMult": 1.0,
+  "Hitpoints": 65,
+  "Initiative": 115,
+  "MeleeDefense": 0,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 65,
+  "Stamina": 100,
+  "XP": 250,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "FleshCradle": {
+  "ActionPoints": 0,
+  "Armor": [
+   9999,
+   9999
+  ],
+  "Bravery": 999,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 0,
+  "Hitpoints": 9999,
+  "Initiative": 50,
+  "MeleeDefense": -50,
+  "MeleeSkill": 1,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -50,
+  "RangedSkill": 1,
+  "Stamina": 999,
+  "XP": 0,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "FlyingSkull": {
+  "ActionPoints": 6,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 25,
+  "Initiative": 80,
+  "MeleeDefense": 10,
+  "MeleeSkill": 0,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 1,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "Footman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 75,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "FrenziedDirewolf": {
+  "ActionPoints": 12,
+  "Armor": [
+   30,
+   30
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 150,
+  "Initiative": 150,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 0,
+  "Stamina": 180,
+  "XP": 300,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "FrenziedHyena": {
+  "ActionPoints": 14,
+  "Armor": [
+   20,
+   20
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 140,
+  "Initiative": 130,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 0,
+  "Stamina": 180,
+  "XP": 300,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Ghost": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 1,
+  "Initiative": 95,
+  "MeleeDefense": 30,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 999,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 225,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "GhostKnight": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 275,
+  "Initiative": 105,
+  "MeleeDefense": 50,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 999,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 500,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "Ghoul": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "Hitpoints": 80,
+  "Initiative": 125,
+  "MeleeDefense": 10,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 130,
+  "XP": 125,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Gladiator": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 110,
+  "Initiative": 125,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 65,
+  "Stamina": 135,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "GoblinAmbusher": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 55,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 40,
+  "Initiative": 140,
+  "MeleeDefense": 10,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 35,
+  "RangedSkill": 75,
+  "Stamina": 100,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_greenskins.nut"
+  ],
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "GoblinFighter": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 65,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 40,
+  "Initiative": 130,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 65,
+  "Stamina": 100,
+  "XP": 200,
+  "_reforged": [
+   "hooks/config/faction_greenskins.nut"
+  ],
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "GoblinLeader": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 120,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 35,
+  "RangedSkill": 80,
+  "Stamina": 130,
+  "XP": 400,
+  "_reforged": [
+   "hooks/config/faction_greenskins.nut"
+  ],
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "GoblinShaman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 35,
+  "RangedSkill": 60,
+  "Stamina": 90,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_greenskins.nut"
+  ],
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "GoblinWolfrider": {
+  "ActionPoints": 13,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 60,
+  "Initiative": 130,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 50,
+  "Stamina": 150,
+  "XP": 150,
+  "_reforged": [
+   "hooks/config/faction_greenskins.nut"
+  ],
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "GrandDiviner": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 1.0,
+  "Hitpoints": 115,
+  "Initiative": 105,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 35,
+  "RangedSkill": 0,
+  "Stamina": 110,
+  "XP": 500,
+  "_reforged": [
+   "hooks/config/faction_undead.nut"
+  ],
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "GreaterFleshGolem": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 700,
+  "Initiative": 35,
+  "MeleeDefense": 10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 10,
+  "RangedSkill": 70,
+  "Stamina": 100,
+  "XP": 400,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "Greatsword": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 90,
+  "Initiative": 115,
+  "MeleeDefense": 20,
+  "MeleeSkill": 85,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 115,
+  "XP": 400,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "GreenskinCatapult": {
+  "ActionPoints": 1,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 250,
+  "Initiative": 50,
+  "MeleeDefense": -30,
+  "MeleeSkill": 1,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -20,
+  "RangedSkill": 1,
+  "Stamina": 200,
+  "XP": 100,
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "Gunner": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 120,
+  "MeleeDefense": 5,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 75,
+  "Stamina": 120,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "HedgeKnight": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 150,
+  "Initiative": 105,
+  "MeleeDefense": 25,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 160,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Hexe": {
+  "ActionPoints": 9,
+  "Armor": [
+   25,
+   0
+  ],
+  "Bravery": 160,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 100,
+  "MeleeDefense": 5,
+  "MeleeSkill": 0,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 0,
+  "Stamina": 80,
+  "Vision": 8,
+  "XP": 450,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Hyena": {
+  "ActionPoints": 14,
+  "Armor": [
+   20,
+   20
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 120,
+  "Initiative": 90,
+  "MeleeDefense": 15,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 180,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Knight": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 135,
+  "Initiative": 115,
+  "MeleeDefense": 25,
+  "MeleeSkill": 95,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 60,
+  "Stamina": 150,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "Kraken": {
+  "ActionPoints": 9,
+  "Armor": [
+   1600,
+   1600
+  ],
+  "Bravery": 999,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 25,
+  "Hitpoints": 3800,
+  "Initiative": -300,
+  "MeleeDefense": -15,
+  "MeleeSkill": 999,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -15,
+  "RangedSkill": 0,
+  "Stamina": 999,
+  "XP": 2500,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "KrakenTentacle": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 25,
+  "Hitpoints": 300,
+  "Initiative": 100,
+  "MeleeDefense": 25,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 0,
+  "Stamina": 999,
+  "XP": 200,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "LesserFleshGolem": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 200,
+  "Initiative": 50,
+  "MeleeDefense": 0,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 150,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "Lindwurm": {
+  "ActionPoints": 7,
+  "Armor": [
+   400,
+   200
+  ],
+  "Bravery": 180,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 1100,
+  "Initiative": 80,
+  "MeleeDefense": 5,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -10,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 800,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "ManAtArms": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 250,
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "MasterArcher": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 140,
+  "MeleeDefense": 15,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 45,
+  "RangedSkill": 90,
+  "Stamina": 135,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Mercenary": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 90,
+  "Initiative": 125,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 65,
+  "Stamina": 135,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "MercenaryRanged": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 65,
+  "Initiative": 125,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 75,
+  "Stamina": 135,
+  "XP": 300,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Militia": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 50,
+  "Initiative": 90,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 35,
+  "Stamina": 100,
+  "XP": 100,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "MilitiaCaptain": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 130,
+  "MeleeDefense": 15,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 130,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "MilitiaRanged": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 50,
+  "Initiative": 100,
+  "MeleeDefense": 0,
+  "MeleeSkill": 40,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 100,
+  "XP": 100,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "MilitiaVeteran": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 120,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 200,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Mortar": {
+  "ActionPoints": 6,
+  "Armor": [
+   9999,
+   9999
+  ],
+  "Bravery": 999,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 0,
+  "Hitpoints": 9999,
+  "Initiative": 50,
+  "MeleeDefense": -50,
+  "MeleeSkill": 1,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -50,
+  "RangedSkill": 1,
+  "Stamina": 999,
+  "XP": 0,
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "Necromancer": {
+  "ActionPoints": 7,
+  "Armor": [
+   20,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "Hitpoints": 50,
+  "Initiative": 90,
+  "MeleeDefense": 5,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 90,
+  "XP": 400,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "Noble": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 75,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 75,
+  "Initiative": 120,
+  "MeleeDefense": 10,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 60,
+  "Stamina": 125,
+  "XP": 300,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "NomadArcher": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 55,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 110,
+  "MeleeDefense": 5,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 65,
+  "Stamina": 115,
+  "XP": 225,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "NomadCutthroat": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 45,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 55,
+  "Initiative": 95,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 100,
+  "XP": 175,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "NomadLeader": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 75,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 100,
+  "Initiative": 125,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 65,
+  "Stamina": 130,
+  "XP": 375,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "NomadOutlaw": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 75,
+  "Initiative": 115,
+  "MeleeDefense": 15,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 55,
+  "Stamina": 125,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "NomadSlinger": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 45,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 55,
+  "Initiative": 95,
+  "MeleeDefense": 0,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 60,
+  "Stamina": 100,
+  "XP": 175,
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "Oathbringer": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 125,
+  "Initiative": 135,
+  "MeleeDefense": 20,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 145,
+  "XP": 375,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "Officer": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 110,
+  "Initiative": 110,
+  "MeleeDefense": 25,
+  "MeleeSkill": 85,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 60,
+  "Stamina": 130,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_southern.nut"
+  ],
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "OrcBerserker": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "DamageTotalMult": 1.2,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 35,
+  "Hitpoints": 250,
+  "Initiative": 125,
+  "MeleeDefense": 5,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 30,
+  "Stamina": 200,
+  "XP": 350,
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "OrcWarlord": {
+  "ActionPoints": 8,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "DamageTotalMult": 1.35,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 300,
+  "Initiative": 125,
+  "MeleeDefense": -10,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -10,
+  "RangedSkill": 40,
+  "Stamina": 250,
+  "XP": 500,
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "OrcWarrior": {
+  "ActionPoints": 8,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 75,
+  "DamageTotalMult": 1.25,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 200,
+  "Initiative": 120,
+  "MeleeDefense": -10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -10,
+  "RangedSkill": 40,
+  "Stamina": 200,
+  "XP": 400,
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "OrcYoung": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 65,
+  "DamageTotalMult": 1.15,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 25,
+  "Hitpoints": 125,
+  "Initiative": 120,
+  "MeleeDefense": -5,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -5,
+  "RangedSkill": 50,
+  "Stamina": 150,
+  "XP": 250,
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "Peasant": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 35,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 50,
+  "Initiative": 90,
+  "MeleeDefense": 0,
+  "MeleeSkill": 40,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 30,
+  "Stamina": 100,
+  "XP": 50,
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "RF_ArbalesterHeavy": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 120,
+  "MeleeDefense": 5,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 70,
+  "Stamina": 110,
+  "XP": 325,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_BanditBaron": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 120,
+  "Initiative": 125,
+  "MeleeDefense": 30,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 150,
+  "XP": 500,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_BanditHighwayman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 130,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 70,
+  "Stamina": 120,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_BanditMarauder": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 85,
+  "Initiative": 115,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 65,
+  "Stamina": 130,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_BanditMarauderTough": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 150,
+  "Initiative": 80,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 125,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_bandits.nut (addTroopAndActor)"
+ },
+ "RF_BanditOutlaw": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 55,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 125,
+  "MeleeDefense": 10,
+  "MeleeSkill": 72,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 60,
+  "Stamina": 110,
+  "XP": 300,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_BanditPillager": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 75,
+  "Initiative": 105,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 55,
+  "Stamina": 115,
+  "XP": 225,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_BanditPillagerTough": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 110,
+  "Initiative": 70,
+  "MeleeDefense": 0,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 115,
+  "XP": 225,
+  "_source": "reforged hooks/config/faction_bandits.nut (addTroopAndActor)"
+ },
+ "RF_BanditRaiderTough": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 130,
+  "Initiative": 75,
+  "MeleeDefense": 5,
+  "MeleeSkill": 72,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 120,
+  "XP": 300,
+  "_source": "reforged hooks/config/faction_bandits.nut (addTroopAndActor)"
+ },
+ "RF_BanditSharpshooter": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 55,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 65,
+  "Initiative": 115,
+  "MeleeDefense": 5,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 70,
+  "Stamina": 115,
+  "XP": 275,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_BanditThugTough": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 90,
+  "Initiative": 60,
+  "MeleeDefense": -5,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 45,
+  "Stamina": 100,
+  "XP": 150,
+  "_source": "reforged hooks/config/faction_bandits.nut (addTroopAndActor)"
+ },
+ "RF_BanditVandal": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 45,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 110,
+  "MeleeDefense": 0,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 55,
+  "Stamina": 100,
+  "XP": 225,
+  "_source": "reforged hooks/config/faction_bandits.nut (addEntity)"
+ },
+ "RF_Banshee": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 1,
+  "Initiative": 100,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 999,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 550,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_BillmanHeavy": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 110,
+  "MeleeDefense": 10,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 325,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_DraugrHero": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 220,
+  "Initiative": 70,
+  "MeleeDefense": 30,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 650,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_DraugrHuskarl": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 200,
+  "Initiative": 65,
+  "MeleeDefense": 20,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 450,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_DraugrShaman": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 150,
+  "Initiative": 75,
+  "MeleeDefense": 5,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 20,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 500,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_DraugrThrall": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 120,
+  "Initiative": 55,
+  "MeleeDefense": 5,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 200,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_DraugrWarrior": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 160,
+  "Initiative": 60,
+  "MeleeDefense": 10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_Fencer": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 60,
+  "Initiative": 130,
+  "MeleeDefense": 20,
+  "MeleeSkill": 85,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 400,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_FootmanHeavy": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 85,
+  "Initiative": 120,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 50,
+  "Stamina": 130,
+  "XP": 325,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_Herald": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 115,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 50,
+  "Stamina": 125,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_HeraldsBodyguard": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 120,
+  "Initiative": 130,
+  "MeleeDefense": 20,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 60,
+  "Stamina": 140,
+  "XP": 475,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_Hollenhund": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 150,
+  "Initiative": 110,
+  "MeleeDefense": 20,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 50,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 400,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_KnightAnointed": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 120,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 150,
+  "Initiative": 125,
+  "MeleeDefense": 25,
+  "MeleeSkill": 100,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 60,
+  "Stamina": 170,
+  "XP": 600,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_ManAtArms": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 90,
+  "Initiative": 110,
+  "MeleeDefense": 20,
+  "MeleeSkill": 85,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 400,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_Marshal": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 160,
+  "Initiative": 120,
+  "MeleeDefense": 30,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 60,
+  "Stamina": 140,
+  "XP": 475,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_SkeletonCenturion": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 75,
+  "Initiative": 80,
+  "MeleeDefense": 15,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 400,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_SkeletonDecanus": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 65,
+  "Initiative": 75,
+  "MeleeDefense": 10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 325,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_SkeletonHeavyElite": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 90,
+  "Initiative": 75,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 450,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_SkeletonLegatus": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 85,
+  "Initiative": 85,
+  "MeleeDefense": 20,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 20,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 500,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_SkeletonMediumElite": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 85,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 70,
+  "Initiative": 80,
+  "MeleeDefense": 10,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 325,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_Squire": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 120,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 50,
+  "Stamina": 120,
+  "XP": 275,
+  "_source": "reforged hooks/config/faction_military.nut (addEntity)"
+ },
+ "RF_VampireLord": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 300,
+  "Initiative": 140,
+  "MeleeDefense": 30,
+  "MeleeSkill": 95,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 30,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 700,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_ZombieHero": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 110,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 230,
+  "Initiative": 70,
+  "MeleeDefense": 10,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_ZombieOrcBerserker": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 350,
+  "Initiative": 60,
+  "MeleeDefense": 0,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": -5,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 300,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_ZombieOrcWarlord": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 600,
+  "Initiative": 60,
+  "MeleeDefense": -15,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": -15,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 450,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_ZombieOrcWarrior": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 300,
+  "Initiative": 60,
+  "MeleeDefense": -15,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": -15,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 350,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "RF_ZombieOrcYoung": {
+  "ActionPoints": 6,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 200,
+  "Initiative": 60,
+  "MeleeDefense": -10,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": -10,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 200,
+  "_source": "reforged hooks/config/faction_undead.nut (addEntity)"
+ },
+ "SandGolem": {
+  "ActionPoints": 8,
+  "Armor": [
+   110,
+   110
+  ],
+  "Bravery": 999,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 25,
+  "Hitpoints": 110,
+  "Initiative": 60,
+  "MeleeDefense": -5,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -5,
+  "RangedSkill": 60,
+  "Stamina": 400,
+  "XP": 150,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Schrat": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 200,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 25,
+  "Hitpoints": 600,
+  "Initiative": 60,
+  "MeleeDefense": -5,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": -5,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 600,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "SchratSmall": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 150,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 75,
+  "Initiative": 80,
+  "MeleeDefense": 15,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 50,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Sergeant": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 130,
+  "Initiative": 110,
+  "MeleeDefense": 25,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 60,
+  "Stamina": 130,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "Serpent": {
+  "ActionPoints": 9,
+  "Armor": [
+   40,
+   40
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 130,
+  "Initiative": 50,
+  "MeleeDefense": 15,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 0,
+  "Stamina": 110,
+  "XP": 175,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "SkeletonBoss": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 140,
+  "DamageTotalMult": 1.35,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 350,
+  "Initiative": 70,
+  "MeleeDefense": 20,
+  "MeleeSkill": 90,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 600,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonHeavy": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 75,
+  "Initiative": 75,
+  "MeleeDefense": 10,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 350,
+  "_reforged": [
+   "hooks/config/faction_undead.nut"
+  ],
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonLich": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 240,
+  "Initiative": 50,
+  "MeleeDefense": 15,
+  "MeleeSkill": 0,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 750,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonLichMirrorImage": {
+  "ActionPoints": 5,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 1,
+  "Initiative": 70,
+  "MeleeDefense": 20,
+  "MeleeSkill": 75,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 20,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 1,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonLight": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 80,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 45,
+  "Initiative": 65,
+  "MeleeDefense": 0,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 150,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonMedium": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 55,
+  "Initiative": 65,
+  "MeleeDefense": 0,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 250,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonPhylactery": {
+  "ActionPoints": 0,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 0,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 0,
+  "Hitpoints": 25,
+  "Initiative": 0,
+  "MeleeDefense": -50,
+  "MeleeSkill": 0,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 0,
+  "XP": 0,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "SkeletonPriest": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 65,
+  "Initiative": 5,
+  "MeleeDefense": 0,
+  "MeleeSkill": 40,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 5,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 450,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "Slave": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 55,
+  "Initiative": 90,
+  "MeleeDefense": 5,
+  "MeleeSkill": 45,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 5,
+  "RangedSkill": 35,
+  "Stamina": 100,
+  "XP": 50,
+  "_source": "vanilla config/faction_southern.nut"
+ },
+ "Spider": {
+  "ActionPoints": 11,
+  "Armor": [
+   20,
+   20
+  ],
+  "Bravery": 45,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 60,
+  "Initiative": 150,
+  "MeleeDefense": 15,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 0,
+  "Stamina": 130,
+  "XP": 100,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "SpiderEggs": {
+  "ActionPoints": 0,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 0,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 0,
+  "Hitpoints": 20,
+  "Initiative": 0,
+  "MeleeDefense": -50,
+  "MeleeSkill": 0,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 0,
+  "XP": 0,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "StandardBearer": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 105,
+  "MeleeDefense": 10,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 50,
+  "Stamina": 115,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_military.nut"
+  ],
+  "_source": "vanilla config/faction_military.nut"
+ },
+ "Swordmaster": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 80,
+  "Initiative": 130,
+  "MeleeDefense": 60,
+  "MeleeSkill": 100,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 50,
+  "Stamina": 130,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_civilian.nut"
+  ],
+  "_source": "vanilla config/faction_civilian.nut"
+ },
+ "TricksterGod": {
+  "ActionPoints": 9,
+  "Armor": [
+   140,
+   140
+  ],
+  "Bravery": 999,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 2200,
+  "Initiative": 95,
+  "MeleeDefense": 20,
+  "MeleeSkill": 95,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 1500,
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Unhold": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 500,
+  "Initiative": 75,
+  "MeleeDefense": 5,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 400,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "UnholdBog": {
+  "ActionPoints": 9,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 130,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 500,
+  "Initiative": 75,
+  "MeleeDefense": 5,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 15,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 400,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "UnholdFrost": {
+  "ActionPoints": 9,
+  "Armor": [
+   90,
+   90
+  ],
+  "Bravery": 150,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 30,
+  "Hitpoints": 600,
+  "Initiative": 85,
+  "MeleeDefense": 5,
+  "MeleeSkill": 70,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 400,
+  "XP": 450,
+  "_reforged": [
+   "hooks/config/faction_beasts.nut"
+  ],
+  "_source": "vanilla config/faction_beasts.nut"
+ },
+ "Vampire": {
+  "ActionPoints": 8,
+  "Armor": [
+   20,
+   0
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 225,
+  "Initiative": 130,
+  "MeleeDefense": 25,
+  "MeleeSkill": 85,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 25,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 400,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "WarWolf": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 90,
+  "Initiative": 135,
+  "MeleeDefense": 25,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 25,
+  "RangedSkill": 0,
+  "Stamina": 150,
+  "XP": 150,
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "Wardog": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 50,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 50,
+  "Initiative": 130,
+  "MeleeDefense": 25,
+  "MeleeSkill": 55,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 30,
+  "RangedSkill": 0,
+  "Stamina": 130,
+  "XP": 75,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "Warhound": {
+  "ActionPoints": 11,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 60,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 15,
+  "Hitpoints": 70,
+  "Initiative": 110,
+  "MeleeDefense": 20,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 20,
+  "RangedSkill": 0,
+  "Stamina": 140,
+  "XP": 100,
+  "_reforged": [
+   "hooks/config/faction_bandits.nut"
+  ],
+  "_source": "vanilla config/faction_bandits.nut"
+ },
+ "Wolf": {
+  "ActionPoints": 12,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 40,
+  "FatigueEffectMult": 1.0,
+  "FatigueRecoveryRate": 20,
+  "Hitpoints": 40,
+  "Initiative": 140,
+  "MeleeDefense": 15,
+  "MeleeSkill": 65,
+  "MoraleEffectMult": 1.0,
+  "RangedDefense": 10,
+  "RangedSkill": 0,
+  "Stamina": 150,
+  "XP": 100,
+  "_source": "vanilla config/faction_greenskins.nut"
+ },
+ "Zombie": {
+  "ActionPoints": 6,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 100,
+  "Initiative": 45,
+  "MeleeDefense": -5,
+  "MeleeSkill": 45,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": -5,
+  "RangedSkill": 5,
+  "Stamina": 100,
+  "XP": 100,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "ZombieBetrayer": {
+  "ActionPoints": 8,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 110,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 200,
+  "Initiative": 70,
+  "MeleeDefense": 5,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 350,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "ZombieBoss": {
+  "ActionPoints": 7,
+  "Armor": [
+   400,
+   250
+  ],
+  "Bravery": 110,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 500,
+  "Initiative": 75,
+  "MeleeDefense": 25,
+  "MeleeSkill": 95,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 500,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "ZombieKnight": {
+  "ActionPoints": 7,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 70,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 180,
+  "Initiative": 60,
+  "MeleeDefense": 5,
+  "MeleeSkill": 60,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 250,
+  "_reforged": [
+   "hooks/config/faction_undead.nut"
+  ],
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "ZombiePlayer": {
+  "ActionPoints": 6,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 130,
+  "Initiative": 50,
+  "MeleeDefense": 5,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 5,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 150,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "ZombieTreasureHunter": {
+  "ActionPoints": 8,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 90,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 180,
+  "Initiative": 70,
+  "MeleeDefense": 5,
+  "MeleeSkill": 80,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": 0,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 250,
+  "_source": "vanilla config/faction_undead.nut"
+ },
+ "ZombieYeoman": {
+  "ActionPoints": 6,
+  "Armor": [
+   0,
+   0
+  ],
+  "Bravery": 100,
+  "FatigueEffectMult": 0.0,
+  "Hitpoints": 130,
+  "Initiative": 45,
+  "MeleeDefense": -5,
+  "MeleeSkill": 50,
+  "MoraleEffectMult": 0.0,
+  "RangedDefense": -5,
+  "RangedSkill": 0,
+  "Stamina": 100,
+  "XP": 150,
+  "_source": "vanilla config/faction_undead.nut"
+ }
+}
