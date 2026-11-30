@@ -8,13 +8,23 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bbsim                      # noqa: E402
 from bbsim import const           # noqa: E402
 import legacy_bb_sim as legacy    # noqa: E402
+from bbsim.ai import ironbreaker_ready             # noqa: E402
+from bbsim.entities import BUILDS                  # noqa: E402
+from bbsim.library.perks import Ironbreaker        # noqa: E402
 
-PAIRS = {"hammer": "2h_hammer", "mace": "2h_mace", "flail": "2h_flail"}
+# The legacy simulator models NWM 0.3.5: Ironbreaker's discount skips Smite (the build Shatters at the discount)
+# and there is no break damage.
+BUILDS["2h_hammer_nwm035"] = dict(BUILDS["2h_hammer"], rules=[("actives.shatter", ironbreaker_ready),
+                                                              ("actives.smite", None)])
+ELIGIBLE_035 = tuple(i for i in Ironbreaker.eligible if i not in ("actives.smite", "actives.batter"))
+
+PAIRS = {"hammer": "2h_hammer_nwm035", "mace": "2h_mace", "flail": "2h_flail"}
 
 
 def compare(n=1000):
     const.LEGACY_RNG = True
     pct, const.NWM_IRONBREAKER_BREAK_DAMAGE_PCT = const.NWM_IRONBREAKER_BREAK_DAMAGE_PCT, 0.0  # legacy = NWM 0.3.5
+    eligible, Ironbreaker.eligible = Ironbreaker.eligible, ELIGIBLE_035
     bad = 0
     for old, new in PAIRS.items():
         for seed in range(1, n + 1):
@@ -34,6 +44,7 @@ def compare(n=1000):
         print(f"{old}: compared {n} seeds")
     const.LEGACY_RNG = False
     const.NWM_IRONBREAKER_BREAK_DAMAGE_PCT = pct
+    Ironbreaker.eligible = eligible
     print("PASS" if bad == 0 else f"FAIL: {bad} mismatches")
     return bad == 0
 

@@ -170,8 +170,8 @@ class Ironbreaker(Perk):
     part (x the attacker's head multiplier on the head), after the hit is fully resolved (scheduled with the break
     sound). No injury, no fatality; morale check on damage as usual. Additional Fur Padding on body armor stops it."""
     id = "perk.rf_deep_impact"
-    eligible = ("actives.hammer", "actives.crush_armor", "actives.demolish_armor", "actives.shatter",
-                "actives.rf_pummel", "actives.split_shield")
+    eligible = ("actives.hammer", "actives.smite", "actives.batter", "actives.crush_armor",  # Smite/Batter: 0.3.7
+                "actives.demolish_armor", "actives.shatter", "actives.rf_pummel", "actives.split_shield")
 
     def __init__(self):
         super().__init__()

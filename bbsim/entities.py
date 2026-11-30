@@ -42,8 +42,9 @@ BUILDS = {
         color_slot=0,
         label="2H Hammer (NWM)", weapon="weapons/two_handed_hammer",
         perks=["perk.battle_forged", "perk.rf_rattle", "perk.mastery.hammer", "perk.rf_deep_impact"],
-        rules=[("actives.shatter", ironbreaker_ready), ("actives.smite", None)], recover_for="actives.smite",
-        notes="Smite every turn; Shatter at the Ironbreaker discount after a full armor break"),
+        rules=[("actives.smite", None)], recover_for="actives.smite",
+        notes="Smite every turn; after a full armor break the follow-up Smite gets Ironbreaker's discount (NWM 0.3.7; "
+              "a discounted Shatter instead tested slightly worse)"),
     "2h_hammer_rf": dict(
         color_slot=3,
         label="2H Hammer (Reforged)", weapon="weapons/two_handed_hammer", ruleset="reforged",
