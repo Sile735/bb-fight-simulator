@@ -32,6 +32,10 @@ MORALE_MULT = {CONFIDENT: 1.1, STEADY: 1.0, WAVERING: 0.9, BREAKING: 0.8, FLEEIN
 
 HEAD, BODY = "Head", "Body"
 
+# NWM 0.3.6 Ironbreaker: a full armor break deals this share of the hit's armor damage to HP (0 = NWM 0.3.5)
+NWM_IRONBREAKER_BREAK_DAMAGE_PCT = 0.2
+PADDING_UPGRADE_IDS = ("armor_upgrade.additional_padding",)
+
 # Compatibility switch for the regression test against the legacy single-file simulator: the legacy code did not
 # draw rf_direct_damage_limiter's armor-ignore roll. The game always draws it (onBeforeTargetHit), so False = faithful.
 LEGACY_RNG = False

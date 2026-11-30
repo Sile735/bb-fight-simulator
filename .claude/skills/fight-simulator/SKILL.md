@@ -40,7 +40,7 @@ python run.py --brother hedge_knight_l11_nomorale ...   # what-if: brother never
 
 - **Output:** `results/<battle>.{fights,rounds,hits}.csv`, plus `notebooks/<battle>.ipynb`, already executed (10
   charts, 95% CIs: Wilson for proportions, mean ± 1.96·SE for averages).
-  `<battle> = <brother>__<builds>_vs_<enemy-variants>__bb1.5.2.3_rf0.9.3_nwm0.3.5`
+  `<battle> = <brother>__<builds>_vs_<enemy-variants>__bb1.5.2.3_rf0.9.3_nwm0.3.6`
 - **Check the notebook** executed cleanly (no error outputs). Look at the charts: extract PNGs with nbformat and read
   them.
 - **When morale decides most fights** (Fearsome / Menacing enemies), also run the `_nomorale` brother so the weapons

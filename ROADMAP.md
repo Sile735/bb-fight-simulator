@@ -1,6 +1,6 @@
 # Roadmap
 
-Game and mods: Battle Brothers 1.5.2.3, MSU 1.9.0, Modular Vanilla 0.9.2, Reforged 0.9.3, NWM 0.3.5.
+Game and mods: Battle Brothers 1.5.2.3, MSU 1.9.0, Modular Vanilla 0.9.2, Reforged 0.9.3, NWM 0.3.6 (Ironbreaker break damage). Results named nwm0.3.5 predate it.
 Re-verify everything below when any of these change.
 
 ## Phase 1 (done)

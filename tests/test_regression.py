@@ -14,6 +14,7 @@ PAIRS = {"hammer": "2h_hammer", "mace": "2h_mace", "flail": "2h_flail"}
 
 def compare(n=1000):
     const.LEGACY_RNG = True
+    pct, const.NWM_IRONBREAKER_BREAK_DAMAGE_PCT = const.NWM_IRONBREAKER_BREAK_DAMAGE_PCT, 0.0  # legacy = NWM 0.3.5
     bad = 0
     for old, new in PAIRS.items():
         for seed in range(1, n + 1):
@@ -32,6 +33,7 @@ def compare(n=1000):
                     print(f"MISMATCH {old} seed {seed}: legacy {ka} engine {kb}")
         print(f"{old}: compared {n} seeds")
     const.LEGACY_RNG = False
+    const.NWM_IRONBREAKER_BREAK_DAMAGE_PCT = pct
     print("PASS" if bad == 0 else f"FAIL: {bad} mismatches")
     return bad == 0
 

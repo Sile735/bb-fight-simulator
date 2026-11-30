@@ -9,7 +9,7 @@ Output (results/):  <battle>.fights.csv   one row per fight
                     <battle>.rounds.csv   state at the end of every round (long format)
                     <battle>.hits.csv     every landed brother hit
 <battle> = <brother>__<builds>_vs_<enemies>__<version tag>, e.g.
-  hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.5
+  hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.6
 --notebook also writes notebooks/<battle>.ipynb (charts with 95% CI) and runs it.
 """
 import argparse
@@ -73,6 +73,7 @@ def simulate(brother, builds, enemies, runs, seed0, allow_incomplete=False):
                            bro_dmg_hp=b.stats.get("dmg_hp", 0), bro_dmg_armor=round(b.stats.get("dmg_armor", 0), 2),
                            foe_attacks=o.stats.get("attacks", 0), foe_hits=o.stats.get("hits", 0),
                            foe_dmg_hp=o.stats.get("dmg_hp", 0), foe_dmg_armor=round(o.stats.get("dmg_armor", 0), 2),
+                           bro_ib_break_dmg=b.stats.get("ib_break_dmg", 0),
                            bro_morale_drops=b.stats.get("morale_drops", 0),
                            foe_morale_drops=o.stats.get("morale_drops", 0),
                            bro_injuries=len(b.stats.get("injuries", [])), foe_injuries=len(o.stats.get("injuries", [])),

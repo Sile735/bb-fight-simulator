@@ -165,7 +165,10 @@ class HammerMastery(Perk):
 
 class Ironbreaker(Perk):
     """NWM hooks/skills/perks/perk_rf_deep_impact.nut (replaces Deep Impact). After a full armor break, the next
-    eligible hammer skill costs 3 AP less, 50% damage, 50% Fatigue. Once per turn. 2H hammers gain Pummel."""
+    eligible hammer skill costs 3 AP less, 50% damage, 50% Fatigue. Once per turn. 2H hammers gain Pummel.
+    NWM 0.3.6: every full armor break also deals round(armor damage x 20%) to HP, ignoring armor, on the same body
+    part (x the attacker's head multiplier on the head), after the hit is fully resolved (scheduled with the break
+    sound). No injury, no fatality; morale check on damage as usual. Additional Fur Padding on body armor stops it."""
     id = "perk.rf_deep_impact"
     eligible = ("actives.hammer", "actives.crush_armor", "actives.demolish_armor", "actives.shatter",
                 "actives.rf_pummel", "actives.split_shield")
@@ -173,6 +176,7 @@ class Ironbreaker(Perk):
     def __init__(self):
         super().__init__()
         self.pending = self.discount_ready = self.used_this_turn = False
+        self.break_queue = []
 
     def on_added(self):
         w = self.actor.weapon
@@ -188,10 +192,35 @@ class Ironbreaker(Perk):
         if not is_weapon_attack(skill, "hammer") or not is_armor_break(target, part, dmg_armor):
             return
         self.log(f"      FULL ARMOR BREAK: {target.armor_item(part).name} destroyed")
+        self._schedule_break_damage(target, part, dmg_armor)
         if not self.used_this_turn and not self.discount_ready:
             self.pending = True
 
+    def _schedule_break_damage(self, target, part, dmg_armor):  # NWM_scheduleBreakDamage
+        from ..const import BODY, HEAD, NWM_IRONBREAKER_BREAK_DAMAGE_PCT, PADDING_UPGRADE_IDS, sq_round
+        if not target.is_alive():
+            return
+        if part == BODY and getattr(target.armor_item(part), "upgrade", None) in PADDING_UPGRADE_IDS:
+            return
+        dmg = sq_round(dmg_armor * NWM_IRONBREAKER_BREAK_DAMAGE_PCT)
+        if dmg > 0:
+            body_mult = self.actor.p.head_damage_mult if part == HEAD else 1.0
+            self.break_queue.append((target, part, body_mult, dmg))
+
+    def _deal_break_damage(self):  # NWM.Hammer.dealBreakDamage, as vanilla bleeding builds its HitInfo
+        from ..combat import Hit, receive_damage
+        queue, self.break_queue = self.break_queue, []
+        for target, part, body_mult, dmg in queue:
+            if not target.is_alive():
+                continue
+            self.log(f"      The blow drives through the shattered armor ({dmg} x{body_mult:g}, ignores armor):")
+            hit = Hit(dmg, 0.0, 1.0, 0, part, body_mult, 1.0, None)
+            receive_damage(target, self.actor, self, hit)
+            self.actor.bump("ib_break_dmg", hit.dmg_hp)
+            self.actor.bump("dmg_hp", hit.dmg_hp)
+
     def on_any_skill_executed(self, skill, target, free):
+        self._deal_break_damage()
         if self.discount_ready and not free and self._eligible(skill):
             self.discount_ready = False
             self.actor.bump("ib_used")

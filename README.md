@@ -1,6 +1,6 @@
 # Battle Brothers duel simulator
 
-Simulates 1-on-1 fights under **Battle Brothers 1.5.2.3 + MSU 1.9.0 + Modular Vanilla 0.9.2 + Reforged 0.9.3 + NWM 0.3.5**
+Simulates 1-on-1 fights under **Battle Brothers 1.5.2.3 + MSU 1.9.0 + Modular Vanilla 0.9.2 + Reforged 0.9.3 + NWM 0.3.6**
 (`bbsim/versions.py`). Every rule is ported from the game or mod scripts; each class names the script it mirrors.
 
 ## Use
@@ -14,7 +14,7 @@ python tools/extract_game_data.py                                 # rebuild data
 ```
 
 Each battle is named `<brother>__<builds>_vs_<enemy-variants>__<version tag>`, for example
-`hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.5`.
+`hedge_knight_l11__2h_hammer-2h_mace-2h_flail_vs_orc_warrior-heavy_axe__bb1.5.2.3_rf0.9.3_nwm0.3.6`.
 
 The runner writes three files under `results/`:
 - `<battle>.fights.csv`: one row per fight.
